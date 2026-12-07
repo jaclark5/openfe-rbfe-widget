@@ -95,3 +95,7 @@ node --check src/comparison_widget.js
 ```bash
 micromamba run -n openfe python -m pytest src/test_comparison_widget_export.py
 ```
+
+Notebook example for parity-plot style figures:
+
+- [results/2026_09_03_all/6_sage23_tip3p_vs_rosemary30_opc3_figure.ipynb](results/2026_09_03_all/6_sage23_tip3p_vs_rosemary30_opc3_figure.ipynb)

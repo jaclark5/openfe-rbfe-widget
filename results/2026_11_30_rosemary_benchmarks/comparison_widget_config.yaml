@@ -1,0 +1,9 @@
+# Default configuration for comparison widget export
+# Uses the five submissions from examples/5_multicomparison_plots.ipynb
+
+submissions:
+  'Sage 2.1.1 (ff14SB) TIP3P': '2026-08-25_ff14sb_openff-2.1.1_jacs'
+  'Sage 2.3.0 (ff14SB) TIP3P': '2026-02-12_sage_230_jacs_set'
+  'Sage 2.3.0 (ff14SB) OPC3': '2026-09-03_openff-2.3.0_opc3_jacs_set'
+  'Rosemary 3.0.0-rc1 OPC3': '2026-09-03_openff-2.3.0_opc3_jacs_set'
+  'Rosemary 3.0.0-rc1 TIP3P': '2026-11-30_openff-3.0.0-rc1_tip3p_jacs_set'
